@@ -26,8 +26,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.2-print-newline-escape-sequence",
       "lastSolvedAt": "2026-12-16T09:07:12.865Z"
+    },
+    "Q0.4": {
+      "questionId": "Q0.4",
+      "title": "Print Literal Backslash",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
+      "lastSolvedAt": "2026-12-16T09:22:05.826Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T09:07:12.865Z"
+  "lastSynced": "2026-12-16T09:22:05.826Z"
 }
