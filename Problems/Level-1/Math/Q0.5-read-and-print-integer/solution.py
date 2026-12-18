@@ -3,9 +3,12 @@ Problem: Q0.5 - Read and Print Integer
 Category: Math
 Difficulty: Beginner
 Level: Level 1
-Platform: SEED-IT Platform (https://seedit.site)
+Track: CCD
+Tags: .c, programming
+Platform: SEED-IT Platform (https://seed-it.com)
 Date Solved: 2026-12-18
-Language: python
+Language: python3
+Test Cases: 30 / 30 Passed (100%)
 """
 
 n=int(input())
