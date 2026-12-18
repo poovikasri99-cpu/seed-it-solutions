@@ -78,8 +78,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.7-print-float-with-3-decimals",
       "lastSolvedAt": "2026-12-18T02:44:48.753Z"
+    },
+    "Q0.6": {
+      "questionId": "Q0.6",
+      "title": "Read and Print Character",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.6-read-and-print-character",
+      "lastSolvedAt": "2026-12-18T02:47:05.085Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T02:44:48.753Z"
+  "lastSynced": "2026-12-18T02:47:05.085Z"
 }
