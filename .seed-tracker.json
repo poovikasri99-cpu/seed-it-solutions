@@ -201,8 +201,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum",
       "lastSolvedAt": "2026-12-23T14:41:57.559Z"
+    },
+    "Q0.268": {
+      "questionId": "Q0.268",
+      "title": "Swap First and Last Words in Sentence",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
+      "lastSolvedAt": "2026-12-25T13:06:45.976Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-23T14:42:02.273Z"
+  "lastSynced": "2026-12-25T13:06:45.976Z"
 }
